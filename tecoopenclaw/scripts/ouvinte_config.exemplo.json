@@ -1,0 +1,18 @@
+{
+  "api_id": 0,
+  "api_hash": "COLE_AQUI_O_API_HASH_DE_MY_TELEGRAM_ORG",
+  "phone": "+55DDDNUMERO_DO_CHIP_DO_AGENTE",
+  "notify_whatsapp": "+55DDDNUMERO_DO_DONO",
+  "notify_telegram_chat": "ID_NUMERICO_DO_DONO_NO_TELEGRAM",
+  "dedupe_minutes": 20,
+  "regras": [
+    {
+      "nome": "Exemplo: estoque na loja certa",
+      "chats": ["username_do_bot_de_alertas"],
+      "todas": ["nome do produto"],
+      "alguma": ["nome exato da loja 1", "nome exato da loja 2"],
+      "nenhuma": ["esgotado"],
+      "cortar_em": "texto do rodapé de propaganda"
+    }
+  ]
+}

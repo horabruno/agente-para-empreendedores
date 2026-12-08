@@ -1,0 +1,18 @@
+# Nada disto pode ir para um repositório público: são senhas, sessões e dados seus.
+ouvinte_config.json
+janela_config.json
+janela.json
+*.session
+*.session-journal
+openclaw.json
+auth.json
+.env
+*.log
+ficha-*.md
+*backup*/
+*.tar.gz
+
+# Lixo de máquina
+.DS_Store
+__pycache__/
+venv/

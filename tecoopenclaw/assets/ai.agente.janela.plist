@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Limpa de hora em hora as janelas vencidas. Troque USUARIO pelo usuário do macOS. -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>ai.agente.janela</string>
+  <key>ProgramArguments</key><array><string>/usr/bin/python3</string><string>/Users/USUARIO/.openclaw/scripts/janela.py</string><string>prune</string></array>
+  <key>StartInterval</key><integer>3600</integer>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/Users/USUARIO/.openclaw/scripts/janela.log</string>
+  <key>StandardErrorPath</key><string>/Users/USUARIO/.openclaw/scripts/janela.log</string>
+</dict></plist>

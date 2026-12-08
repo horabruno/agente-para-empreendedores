@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Mantém o ouvinte do Telegram ligado. Se ele sair sem erro (sem regras), não reinicia. Troque USUARIO. -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>ai.agente.ouvinte</string>
+  <key>ProgramArguments</key><array><string>/Users/USUARIO/.openclaw/scripts/venv/bin/python</string><string>/Users/USUARIO/.openclaw/scripts/telegram_ouvinte.py</string></array>
+  <key>WorkingDirectory</key><string>/Users/USUARIO/.openclaw/scripts</string>
+  <key>KeepAlive</key><dict><key>SuccessfulExit</key><false/></dict>
+  <key>RunAtLoad</key><true/>
+  <key>ThrottleInterval</key><integer>30</integer>
+  <key>StandardOutPath</key><string>/Users/USUARIO/.openclaw/scripts/ouvinte.out.log</string>
+  <key>StandardErrorPath</key><string>/Users/USUARIO/.openclaw/scripts/ouvinte.out.log</string>
+</dict></plist>
