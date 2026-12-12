@@ -63,12 +63,25 @@ O tutorial inteiro está em [`tecoopenclaw/SKILL.md`](tecoopenclaw/SKILL.md) e d
 | [`tecoopenclaw/assets/`](tecoopenclaw/assets) | Modelos de serviço do macOS para os scripts rodarem sozinhos |
 | [`tecoopenclaw.zip`](tecoopenclaw.zip) | A mesma pasta `tecoopenclaw`, pronta para enviar ao Claude |
 
+## Outra skill: recenturion
+
+Além do tutorial do agente, este repositório guarda a skill `recenturion`. Ela é um resumo, com as minhas palavras, do método de arquitetura de receita que aprendi numa palestra de Renata Centurion, da Winning by Design: os seis modelos, a ampulheta, as três métricas por fase, as escolhas de ida ao mercado e o roteiro SPICED. Serve para o Claude te ajudar a diagnosticar vendas, marketing e atendimento de uma empresa.
+
+A metodologia é da Winning by Design. O resumo é independente, não é material oficial e não traz casos, números nem frases da palestra. Para o método completo, procure os materiais e os cursos deles.
+
+| Arquivo | O que é |
+|---|---|
+| [`recenturion/SKILL.md`](recenturion/SKILL.md) | A skill, que também dá para ler sem IA nenhuma |
+| [`recenturion.zip`](recenturion.zip) | A mesma pasta `recenturion`, pronta para enviar ao Claude |
+
+Para instalar, siga os mesmos caminhos de cima, trocando `tecoopenclaw` por `recenturion`.
+
 ## Cuidado com os seus dados
 
 Nada aqui contém número, email, senha ou token de ninguém. Mantenha assim se for copiar ou adaptar: o `.gitignore` já barra os arquivos que guardam segredos (`ouvinte_config.json`, `*.session`, `openclaw.json`, `.env`), mas confira antes de publicar qualquer coisa sua. Senha e token você digita no Terminal da máquina do agente, nunca cola numa conversa com IA.
 
 ## Licença e responsabilidade
 
-Licença [MIT](LICENSE): use, copie e adapte à vontade. Tudo é fornecido como está, sem garantia. Este projeto não tem vínculo com OpenClaw, Anthropic, WhatsApp, Meta, Telegram, Groq ou Notion, e as regras de cada um desses serviços valem para você. Leia os termos antes de ligar o seu.
+Licença [MIT](LICENSE): use, copie e adapte à vontade. Tudo é fornecido como está, sem garantia. Este projeto não tem vínculo com OpenClaw, Anthropic, WhatsApp, Meta, Telegram, Groq, Notion ou Winning by Design, e as regras de cada um desses serviços valem para você. Leia os termos antes de ligar o seu.
 
 Achou um erro ou tem uma melhoria? Abra uma *issue* aqui no repositório.
